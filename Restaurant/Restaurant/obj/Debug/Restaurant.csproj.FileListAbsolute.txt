@@ -1,0 +1,10 @@
+D:\Visual Studio c#\Restaurant\Restaurant\bin\Debug\Restaurant.exe
+D:\Visual Studio c#\Restaurant\Restaurant\bin\Debug\Restaurant.exe.config
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.csproj.AssemblyReference.cache
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.Form1.resources
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.Properties.Resources.resources
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.csproj.GenerateResource.cache
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.csproj.CoreCompileInputs.cache
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.exe
+D:\Visual Studio c#\Restaurant\Restaurant\obj\Debug\Restaurant.pdb
+D:\Visual Studio c#\Restaurant\Restaurant\bin\Debug\Restaurant.pdb
